@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Codigo_Matriz.vcxproj" Id="8ef7fc83-888f-49d5-b312-cf39fa18b952" />
+</Solution>
